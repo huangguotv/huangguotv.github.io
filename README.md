@@ -50,7 +50,7 @@ huangguo-publish-page/
 
 - **内容主站**：`https://huangguoai.com`
 - **中转入口**：`https://huangguoai.ai`
-- **备用主干**：`https://hgai17.com`
+- **备用主干**：`https://hgai46.com`
 - **商务合作**：`https://huangguoai.me`
 - **实时直连专线**：`https://2a52.bmikbxhi.cc`
 - **官方邮箱**：`huangguoaiai@gmail.com`
