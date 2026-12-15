@@ -13,11 +13,11 @@ const PERMANENT_DOMAINS = [
 
 // 国内可用地址（直连无需代理 / 官方实时轮换节点）
 const SPEED_LINES = [
-  { name: '国内直连线路 01 (极速免翻)', url: 'https://p0a2ic.spvozikpe.cc', tag: '推荐', tagClass: 'tag-fast', baseMs: 22 },
-  { name: '国内直连线路 02 (高速免代理)', url: 'https://eet4cf.ebjztzjm.cc', tag: '极速', tagClass: 'tag-fast', baseMs: 28 },
-  { name: '国内直连线路 03 (电信/多线专线)', url: 'https://kwc1c.spvozikpe.cc', tag: '极速', tagClass: 'tag-fast', baseMs: 31 },
-  { name: '国内直连线路 04 (移动/联通加速)', url: 'https://xe9nxw.ebjztzjm.cc', tag: '流畅', tagClass: 'tag-fast', baseMs: 36 },
-  { name: '国内备用直连 05 (防封容灾线路)', url: 'https://p5e9.spvozikpe.cc', tag: '稳定', tagClass: 'tag-backup', baseMs: 42 },
+  { name: '国内直连线路 01 (极速免翻)', url: 'https://xr6w.gcnvuvpqf.cc', tag: '推荐', tagClass: 'tag-fast', baseMs: 22 },
+  { name: '国内直连线路 02 (高速免代理)', url: 'https://cziv0i.tzxlhplk.cc', tag: '极速', tagClass: 'tag-fast', baseMs: 28 },
+  { name: '国内直连线路 03 (电信/多线专线)', url: 'https://jexfkt.gcnvuvpqf.cc', tag: '极速', tagClass: 'tag-fast', baseMs: 31 },
+  { name: '国内直连线路 04 (移动/联通加速)', url: 'https://ey8bvg.tzxlhplk.cc', tag: '流畅', tagClass: 'tag-fast', baseMs: 36 },
+  { name: '国内备用直连 05 (防封容灾线路)', url: 'https://s11b.gcnvuvpqf.cc', tag: '稳定', tagClass: 'tag-backup', baseMs: 42 },
 ];
 
 // 备用地址发布页（防封矩阵）
